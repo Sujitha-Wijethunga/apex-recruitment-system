@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.admin-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #120382;
+    text-align: center;
+}
+
+.section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.faq-section, .blog-section {
+    width: 45%;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.faq-section h3, .blog-section h3 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #1f2a94;
+}
+
+.button1{
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #1f2a94;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #ffcc00;
+}

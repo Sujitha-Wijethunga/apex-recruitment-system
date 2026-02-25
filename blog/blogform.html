@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexRecruit-Blog_form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="blogform.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo_transparent.png" alt="Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="http://127.0.0.1:5500/about/home.html">Home</a></li>
+                <li><a href="#services.html">Job Board</a></li>
+                <li><a href="#reviews.html">Reviews</a></li>
+                <li><a href="#contact.html">Contact Us</a></li>
+                <li><a href="#about.html">About Us</a></li>
+                <li><a href="#login.html"class="button login">Login</a></li>
+                <li><a href="#signup.html"class="button signup">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Create a New Blog Post</h2>
+            <form action="submit_blog.php" method="POST" enctype="multipart/form-data">
+                
+                <div class="form-group">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" name="title" placeholder="Enter the blog title" required>
+                </div>
+    
+                
+                <div class="form-group">
+                    <label for="content">Content</label>
+                    <textarea id="content" name="content" rows="10" placeholder="Write your blog content here..." required></textarea>
+                </div>
+    
+              
+                <div class="form-group">
+                    <label for="image">Upload Image</label>
+                    <input type="file" id="image" name="image" accept="image/*">
+                </div>
+    
+                
+                <div class="form-group">
+                    <button type="submit">Publish Blog Post</button>
+                </div>
+            </form>
+        </div>
+
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 ApexRecruit Company. All rights reserved.</p>
+            <div class="social-icons">
+                <img src="images/facebook.png" alt="Facebook" class="social-icon">
+                <img src="images/instagram.png" alt="Instagram" class="social-icon">
+                <img src="images/twitter.png" alt="Twitter" class="social-icon">
+                <img src="images/linkedin.png" alt="Linkedin" class="social-icon">
+            </div>
+        </div>
+    </footer>
+    
+    </body>
+    </html>
+    

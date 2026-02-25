@@ -1,0 +1,83 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Lighter background for modern look */
+}
+/* Container for the entire login section */
+.login-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Left side: image styling */
+.left-image {
+    flex: 1;
+    text-align: center;
+}
+
+.left-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Right side: form styling */
+.right-form {
+    flex: 1;
+    padding: 20px;
+}
+
+.right-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.right-form label {
+    font-weight: bold;
+    color: #333;
+}
+
+.right-form input[type="email"],
+.right-form input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.right-form input[type="submit"] {
+    padding: 12px;
+    background-color: #1f2a94;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.right-form input[type="submit"]:hover {
+    background-color: #ffcc00;
+    transform: scale(1.02);
+}
+
+/* Responsive design: stack image and form vertically on smaller screens */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+    }
+
+    .left-image {
+        margin-bottom: 20px;
+    }
+}

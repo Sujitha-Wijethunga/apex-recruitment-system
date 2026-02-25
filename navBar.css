@@ -1,0 +1,114 @@
+
+.header1 {
+    /* background-color: rgb(65 164 255); */
+    background-color: #002244;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px; /* More padding for spacing */
+    font-family: Arial, sans-serif;
+}
+
+.logo img {
+    height: 50px; /* Reduced height for logo */
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; /* Use gap for equal spacing */
+    font-family: Arial, sans-serif;
+}
+
+nav ul li {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease; /* Smooth color change on hover */
+    font-family: Arial, sans-serif;
+}
+
+nav ul li a:hover {
+    color: #ffcc00; /* Standout hover color */
+}
+
+.button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+.signup {
+    background-color: #f4960a;
+    color: white;
+}
+
+.login {
+    background-color: #e9b226; 
+    color: white;
+}
+
+.signup:hover,
+.login:hover {
+    background-color: #ffcc00; /* Unified hover effect */
+    transform: translateY(-2px);
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none; /* Hidden by default */
+    position: absolute;
+    background-color: white;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    min-width: 50px;
+    z-index: 1;
+    top: 100%; 
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.dropdown-content li {
+    padding: 10px;
+    text-align: center;
+}
+
+.dropdown-content li a {
+    color: #333;
+    padding: 10px 15px;
+    display: block;
+    font-weight: normal;
+}
+
+.dropdown-content li a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Show the dropdown when hovering */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Align dropdown items properly */
+.dropdown-content li a {
+    background-color: white;
+    color: #333;
+}
+
+.dropdown-content li a:hover {
+    background-color: #f1f1f1;
+}

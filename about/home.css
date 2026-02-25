@@ -1,0 +1,51 @@
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 800px;
+    object-fit: inherit;/* Make video cover the entire area */
+    z-index: -1; /* Send the video behind other content */
+}
+
+/* Optional: Styling for content on top of the video */
+.content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 2em;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Add a shadow for better visibility */
+    max-width: 80%; /* Limit the content width */
+    margin: 10% ; /* Center the content */
+}
+
+/* Button Styling */
+.button-container{
+    margin-top: 20px;
+    display: flex; /* Use flexbox */
+    justify-content: center; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}   
+
+.btn {
+    display: inline-block;
+    padding: 20px 30px;
+    margin: 25px;
+    font-size: 2em;
+    color: white;
+    background-color: #1f2a94; /* Blue background */
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: scale(1.1); /* Slightly enlarge button on hover */
+}

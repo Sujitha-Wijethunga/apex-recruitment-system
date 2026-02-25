@@ -1,0 +1,95 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Lighter background for modern look */
+}
+/* Main container for the company account page */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 300px;
+}
+
+/* Left side: profile picture */
+.company-pic {
+    flex: 1;
+    text-align: center;
+}
+
+.company-pic img {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px; /* Square picture with rounded corners */
+    object-fit: cover;
+    border: 4px solid #ddd;
+}
+
+/* Right side: company information */
+.company-info {
+    flex: 2;
+    padding-left: 40px;
+}
+
+.company-info p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.company-info p strong {
+    color: #1f2a94;
+}
+
+/* Button container for Edit and Delete buttons */
+.button-container {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.button-container .button {
+    padding: 12px 20px;
+    background-color: #1f2a94;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.button-container .button:hover {
+    background-color: #ffcc00;
+    transform: scale(1.05);
+}
+
+/* Delete button specific styles */
+.delete-button {
+    background-color: #d9534f;
+}
+
+.delete-button:hover {
+    background-color: #c9302c;
+}
+
+/* Responsive design: stack the image and company info vertically on smaller screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .company-info {
+        padding-left: 0;
+        text-align: center;
+    }
+}
